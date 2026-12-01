@@ -48,6 +48,6 @@ The home option "DOST-CO Policies" (`#policies`) lists administrative orders by 
 
 Files in `policies/`: the original PDF `<id>.pdf`, page images `<id>-<n>.jpg` (140 dpi) and `<id>-thumb.jpg`. To add one: `pdftoppm -r 140 -jpeg -jpegopt quality=72 file.pdf policies/<id>`, rename pages to `<id>-1.jpg`, `<id>-2.jpg`…, make a thumbnail, add a line to `POLICIES` in `index.html`, bump the build stamp and push.
 
-## Site Development Plan (DOST Bicutan compound directory)
+## DOST Compound Map (DOST Bicutan compound directory)
 
-The home option "Site Development Plan" (`#compound`) is the DOST Bicutan compound directory, ported from the "DOST Bicutan Compound – Illustrated Site Map" design: 56 places (Central Office, councils, institutes, facilities, others), search, category filters, map pins and step-by-step walking directions from the DOST Main Building that follow the one-way traffic flow. Data is `CP_ITEMS` in `index.html` (map coordinates on a 1320 x 984 stage); the map is `compound/map.svg`.
+The home option "DOST Compound Map" (`#compound`) is the DOST Bicutan compound directory, ported from the "DOST Bicutan Compound – Illustrated Site Map" design: 56 places (Central Office, councils, institutes, facilities, others), search, category filters, map pins and step-by-step walking directions from the DOST Main Building that follow the one-way traffic flow. Data is `CP_ITEMS` in `index.html` (map coordinates on a 1320 x 984 stage); the map is `compound/map.svg`.
